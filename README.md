@@ -1,16 +1,14 @@
-## Hi there 👋
+# Mike-Art-eng  
 
-<!--
-**Mike-Art-eng/Mike-Art-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 Hello, I'm Micheal
 
-Here are some ideas to get you started:
+## About Me  
+- Indie developer  
+- Learning Android app development  
+- Planning to publish apps on Google Play  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact  
+- Email: 18423483350@163.com
+
+## My Projects  
+- First app coming soon to Google Play
